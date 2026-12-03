@@ -70,3 +70,22 @@ keeps the original data unchanged.
 - Exported records can be restored.
 - Clear all removes every record.
 - Load sample data restores 12 records.
+## Storage and security
+
+1. Why did the hostile record not appear?
+
+Answer: The record failed validation because its
+course code did not match the required pattern.
+Therefore, it was filtered out when loading data.
+
+2. Which two defences protected the website?
+
+Answer: Validating records on load rejects invalid
+data. Using textContent prevents user input from
+being interpreted as HTML.
+
+3. Why is client-side validation alone not enough?
+
+Answer: Users can modify browser data and bypass
+JavaScript validation. A real application must also
+validate data on the server.
