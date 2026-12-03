@@ -103,3 +103,17 @@ validate data on the server.
 | 8 | | | |
 | 9 | | | |
 | 10 | | | |
+## Bug log (Task 7)
+
+| # | Symptom (what I saw) | Cause | Fix |
+|---|---|---|---|
+| 1 | Returned undefined | Missing return in arrow function | Used implicit return |
+| 2 | Incorrect number order | Default sort compares text | Added numeric comparator |
+| 3 | 50 marks returned false | Used greater than instead of greater than or equal | Changed to >= |
+| 4 | Returned NaN | Loop accessed an invalid index | Changed <= to < |
+| 5 | Empty array caused an error | Missing initial value in reduce | Returned 0 for empty array and added initial value |
+| 6 | Wrong records were retained | Assignment used instead of comparison | Used !== |
+| 7 | Returned undefined | forEach does not return an array | Replaced forEach with map |
+| 8 | Original object changed | Both variables referenced the same object | Used spread operator |
+| 9 | Invalid JSON caused an error | No error handling | Added try/catch |
+| 10 | CIT3315 was accepted | Missing regex anchors | Added ^ and $ |
