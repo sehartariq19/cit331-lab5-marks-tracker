@@ -54,3 +54,9 @@ around property names.
 Answer: JSON.stringify converts objects into text for
 storage. JSON.parse converts the stored text back into
 JavaScript objects.
+## Sorting
+
+Sorting the original array changes the order of the
+actual records. Using [...records] creates a copy,
+so sorting changes only the displayed order and
+keeps the original data unchanged.
