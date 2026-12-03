@@ -25,3 +25,32 @@ be accessed before initialization.
 F2 returns undefined because an arrow function does
 not have its own this. Using a regular method instead
 allows this to refer to the object itself.
+## Objects and JSON (Task 2)
+
+1. G2 and G3 look similar. Why did only G3 change the original object?
+
+Answer: G2 created a new object using the spread operator.
+G3 referred to the same object, so changing it also changed
+the original object.
+
+2. Why is F2 undefined, and how would you fix it?
+
+Answer: An arrow function does not have its own this.
+Using read() { return this.label; } fixes the problem.
+
+3. When is ?? better than || ?
+
+Answer: The ?? operator is better when 0, false or an
+empty string is a valid value. It only replaces null
+or undefined.
+
+4. Which error name did JSON.parse produce for single-quoted text?
+
+Answer: SyntaxError, because JSON requires double quotes
+around property names.
+
+5. localStorage can only keep text. How do JSON.stringify and JSON.parse solve this?
+
+Answer: JSON.stringify converts objects into text for
+storage. JSON.parse converts the stored text back into
+JavaScript objects.
