@@ -60,3 +60,9 @@ Sorting the original array changes the order of the
 actual records. Using [...records] creates a copy,
 so sorting changes only the displayed order and
 keeps the original data unchanged.
+## Validator tests
+
+- cit331: Valid course code.
+- CIT3315: Invalid course code.
+- Total marks 0: Rejected.
+- Obtained 12 and total 10: Rejected.
