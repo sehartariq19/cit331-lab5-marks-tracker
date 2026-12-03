@@ -2,23 +2,23 @@
 // Fix only the functions above the tests.
 
 // Bug 1
-const double = (n) => { n * 2 };
+const double = (n) => n * 2;
 
 // Bug 2
 function sortNumbers(numbers) {
-    return [...numbers].sort();
+    return [...numbers].sort((a, b) => a - b);
 }
 
 // Bug 3
 function isPass(percentage) {
-    return percentage > 50;
+    return percentage >= 50;
 }
 
 // Bug 4
 function total(numbers) {
     let sum = 0;
 
-    for (let i = 0; i <= numbers.length; i++) {
+    for (let i = 0; i < numbers.length; i++) {
         sum += numbers[i];
     }
 

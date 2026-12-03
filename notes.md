@@ -89,3 +89,17 @@ being interpreted as HTML.
 Answer: Users can modify browser data and bypass
 JavaScript validation. A real application must also
 validate data on the server.
+## Bug log (Task 7)
+
+| # | Symptom (what I saw) | Cause | Fix |
+|---|---|---|---|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
