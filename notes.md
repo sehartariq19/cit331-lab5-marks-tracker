@@ -20,3 +20,8 @@ Error: Uncaught ReferenceError: Cannot access 'isPass' before initialization
 Function declarations can be called before they are
 defined, but arrow functions stored in const cannot
 be accessed before initialization.
+## this
+
+F2 returns undefined because an arrow function does
+not have its own this. Using a regular method instead
+allows this to refer to the object itself.
