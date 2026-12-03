@@ -66,3 +66,21 @@ keeps the original data unchanged.
 - CIT3315: Invalid course code.
 - Total marks 0: Rejected.
 - Obtained 12 and total 10: Rejected.
+## Form behaviour tests
+
+- Empty form displays five error messages.
+- Obtained marks greater than total are rejected.
+- Future dates are rejected.
+- Valid records are added successfully.
+- Invalid fields show errors on blur.
+- HTML in course codes is rejected.
+- Reloading removes unsaved records.
+## Validation
+
+The ^ and $ anchors ensure that the entire course
+code matches the required pattern. Without these
+anchors, invalid extra characters may be accepted.
+
+The novalidate attribute disables the browser's
+native constraint validation so that JavaScript
+can display custom error messages.
