@@ -11,3 +11,12 @@
 
 Each call of makeCounter creates its own private count.
 That is why other() starts at 1 while nextId() continues counting.
+## Hoisting
+
+Output: 50
+
+Error: Uncaught ReferenceError: Cannot access 'isPass' before initialization
+
+Function declarations can be called before they are
+defined, but arrow functions stored in const cannot
+be accessed before initialization.
