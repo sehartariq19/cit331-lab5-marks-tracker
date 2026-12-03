@@ -60,3 +60,13 @@ Sorting the original array changes the order of the
 actual records. Using [...records] creates a copy,
 so sorting changes only the displayed order and
 keeps the original data unchanged.
+## Backup tools tests
+
+- Removed records remain deleted after reload.
+- Export JSON displays the current records.
+- Invalid JSON is rejected.
+- Non-array JSON is rejected.
+- Invalid records are rejected.
+- Exported records can be restored.
+- Clear all removes every record.
+- Load sample data restores 12 records.
